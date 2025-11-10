@@ -1,0 +1,197 @@
+/* General */
+"app_name" = "TripTailor";
+"ok" = "OK";
+"cancel" = "Cancel";
+"save" = "Save";
+"delete" = "Delete";
+"edit" = "Edit";
+"done" = "Done";
+"close" = "Close";
+"error" = "Error";
+"success" = "Success";
+"loading" = "Loading...";
+"search" = "Search";
+"add" = "Add";
+"share" = "Share";
+"settings" = "Settings";
+
+/* Authentication */
+"sign_in" = "Sign In";
+"sign_up" = "Sign Up";
+"sign_out" = "Sign Out";
+"email" = "Email";
+"password" = "Password";
+"confirm_password" = "Confirm Password";
+"forgot_password" = "Forgot Password?";
+"reset_password" = "Reset Password";
+"create_account" = "Create Account";
+"already_have_account" = "Already have an account?";
+"dont_have_account" = "Don't have an account?";
+"display_name" = "Display Name";
+"auth_error" = "Authentication error";
+"password_reset_sent" = "Password reset email sent";
+
+/* Tab Bar */
+"tab_explore" = "Explore";
+"tab_my_trips" = "My Trips";
+"tab_profile" = "Profile";
+
+/* Profile */
+"profile" = "Profile";
+"edit_profile" = "Edit Profile";
+"interests" = "Interests";
+"premium_membership" = "Premium Membership";
+"language" = "Language";
+"select_language" = "Select Language";
+"about" = "About";
+"privacy_policy" = "Privacy Policy";
+"terms_of_service" = "Terms of Service";
+
+/* Trips */
+"my_trips" = "My Trips";
+"new_trip" = "New Trip";
+"trip_details" = "Trip Details";
+"edit_trip" = "Edit Trip";
+"delete_trip" = "Delete Trip";
+"delete_trip_confirmation" = "Are you sure you want to delete this trip?";
+"trip_name" = "Trip Name";
+"destination" = "Destination";
+"destinations" = "Destinations";
+"start_date" = "Start Date";
+"end_date" = "End Date";
+"budget" = "Budget";
+"participants" = "Participants";
+"add_participant" = "Add Participant";
+"share_trip" = "Share Trip";
+"trip_created" = "Trip created successfully";
+"trip_updated" = "Trip updated successfully";
+"trip_deleted" = "Trip deleted successfully";
+"no_trips" = "No trips yet";
+"create_first_trip" = "Create your first trip!";
+
+/* Itinerary */
+"itinerary" = "Itinerary";
+"day" = "Day";
+"days" = "days";
+"places" = "Places";
+"add_place" = "Add Place";
+"remove_place" = "Remove Place";
+"place_details" = "Place Details";
+"visit_time" = "Visit Time";
+"duration" = "Duration";
+"notes" = "Notes";
+"generate_itinerary" = "Generate Itinerary";
+"regenerate" = "Regenerate";
+"optimize_route" = "Optimize Route";
+"view_on_map" = "View on Map";
+
+/* Expenses */
+"expenses" = "Expenses";
+"add_expense" = "Add Expense";
+"expense_details" = "Expense Details";
+"amount" = "Amount";
+"description" = "Description";
+"category" = "Category";
+"paid_by" = "Paid By";
+"split_between" = "Split Between";
+"date" = "Date";
+"total_expenses" = "Total Expenses";
+"your_balance" = "Your Balance";
+"you_owe" = "You owe";
+"owes_you" = "owes you";
+"settle_debt" = "Settle Debt";
+"mark_as_settled" = "Mark as Settled";
+"expense_added" = "Expense added successfully";
+"expense_deleted" = "Expense deleted successfully";
+"debts" = "Debts";
+"no_expenses" = "No expenses yet";
+"settle_with_apple_pay" = "Settle with Apple Pay";
+"payment_processing" = "Processing payment...";
+"payment_successful" = "Payment successful";
+"payment_failed" = "Payment failed";
+
+/* Expense Categories */
+"category_food" = "Food";
+"category_transportation" = "Transportation";
+"category_accommodation" = "Accommodation";
+"category_activities" = "Activities";
+"category_shopping" = "Shopping";
+"category_other" = "Other";
+
+/* Bookings */
+"bookings" = "Bookings";
+"book_hotel" = "Book Hotel";
+"book_flight" = "Book Flight";
+"hotel_bookings" = "Hotel Bookings";
+"flight_bookings" = "Flight Bookings";
+"check_in" = "Check-in";
+"check_out" = "Check-out";
+"guests" = "Guests";
+"rooms" = "Rooms";
+"departure" = "Departure";
+"arrival" = "Arrival";
+"departure_time" = "Departure Time";
+"arrival_time" = "Arrival Time";
+"flight_number" = "Flight Number";
+"airline" = "Airline";
+"booking_reference" = "Booking Reference";
+"price_per_night" = "Price per night";
+"total_price" = "Total Price";
+"search_hotels" = "Search Hotels";
+"search_flights" = "Search Flights";
+"view_booking" = "View Booking";
+"booking_confirmed" = "Booking confirmed";
+"no_bookings" = "No bookings yet";
+
+/* Photos */
+"photos" = "Photos";
+"photo_album" = "Photo Album";
+"add_photos" = "Add Photos";
+"upload_photo" = "Upload Photo";
+"delete_photo" = "Delete Photo";
+"view_photo" = "View Photo";
+"shared_albums" = "Shared Albums";
+"no_photos" = "No photos yet";
+"photo_uploaded" = "Photo uploaded successfully";
+"photo_deleted" = "Photo deleted successfully";
+"select_photos" = "Select Photos";
+"upload_from_library" = "Upload from Library";
+"take_photo" = "Take Photo";
+
+/* Currency */
+"currency_usd" = "USD";
+"currency_eur" = "EUR";
+"currency_gbp" = "GBP";
+"currency_jpy" = "JPY";
+"currency_cny" = "CNY";
+
+/* Errors */
+"error_generic" = "Something went wrong";
+"error_network" = "Network error. Please check your connection.";
+"error_invalid_email" = "Invalid email address";
+"error_invalid_password" = "Password must be at least 6 characters";
+"error_passwords_dont_match" = "Passwords don't match";
+"error_email_in_use" = "Email already in use";
+"error_user_not_found" = "User not found";
+"error_wrong_password" = "Wrong password";
+"error_too_many_requests" = "Too many requests. Please try again later.";
+"error_loading_trip" = "Error loading trip";
+"error_loading_expenses" = "Error loading expenses";
+"error_adding_expense" = "Error adding expense";
+"error_uploading_photo" = "Error uploading photo";
+
+/* Premium */
+"premium_title" = "Go Premium";
+"premium_feature" = "Premium Feature";
+"premium_required" = "This feature requires a premium membership";
+"upgrade_now" = "Upgrade Now";
+"premium_benefits" = "Premium Benefits";
+"unlimited_trips" = "Unlimited trips";
+"advanced_ai" = "Advanced AI features";
+"priority_support" = "Priority support";
+"ad_free" = "Ad-free experience";
+
+/* Notifications */
+"notification_trip_invitation" = "%@ invited you to a trip";
+"notification_expense_added" = "New expense added to %@";
+"notification_itinerary_updated" = "Itinerary updated for %@";

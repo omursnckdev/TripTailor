@@ -1,0 +1,197 @@
+/* General */
+"app_name" = "TripTailor";
+"ok" = "OK";
+"cancel" = "Cancelar";
+"save" = "Guardar";
+"delete" = "Eliminar";
+"edit" = "Editar";
+"done" = "Hecho";
+"close" = "Cerrar";
+"error" = "Error";
+"success" = "Éxito";
+"loading" = "Cargando...";
+"search" = "Buscar";
+"add" = "Añadir";
+"share" = "Compartir";
+"settings" = "Ajustes";
+
+/* Authentication */
+"sign_in" = "Iniciar Sesión";
+"sign_up" = "Registrarse";
+"sign_out" = "Cerrar Sesión";
+"email" = "Correo Electrónico";
+"password" = "Contraseña";
+"confirm_password" = "Confirmar Contraseña";
+"forgot_password" = "¿Olvidaste tu contraseña?";
+"reset_password" = "Restablecer Contraseña";
+"create_account" = "Crear Cuenta";
+"already_have_account" = "¿Ya tienes una cuenta?";
+"dont_have_account" = "¿No tienes una cuenta?";
+"display_name" = "Nombre para Mostrar";
+"auth_error" = "Error de autenticación";
+"password_reset_sent" = "Correo de restablecimiento enviado";
+
+/* Tab Bar */
+"tab_explore" = "Explorar";
+"tab_my_trips" = "Mis Viajes";
+"tab_profile" = "Perfil";
+
+/* Profile */
+"profile" = "Perfil";
+"edit_profile" = "Editar Perfil";
+"interests" = "Intereses";
+"premium_membership" = "Membresía Premium";
+"language" = "Idioma";
+"select_language" = "Seleccionar Idioma";
+"about" = "Acerca de";
+"privacy_policy" = "Política de Privacidad";
+"terms_of_service" = "Términos de Servicio";
+
+/* Trips */
+"my_trips" = "Mis Viajes";
+"new_trip" = "Nuevo Viaje";
+"trip_details" = "Detalles del Viaje";
+"edit_trip" = "Editar Viaje";
+"delete_trip" = "Eliminar Viaje";
+"delete_trip_confirmation" = "¿Estás seguro de que quieres eliminar este viaje?";
+"trip_name" = "Nombre del Viaje";
+"destination" = "Destino";
+"destinations" = "Destinos";
+"start_date" = "Fecha de Inicio";
+"end_date" = "Fecha de Fin";
+"budget" = "Presupuesto";
+"participants" = "Participantes";
+"add_participant" = "Añadir Participante";
+"share_trip" = "Compartir Viaje";
+"trip_created" = "Viaje creado con éxito";
+"trip_updated" = "Viaje actualizado con éxito";
+"trip_deleted" = "Viaje eliminado con éxito";
+"no_trips" = "Aún no hay viajes";
+"create_first_trip" = "¡Crea tu primer viaje!";
+
+/* Itinerary */
+"itinerary" = "Itinerario";
+"day" = "Día";
+"days" = "días";
+"places" = "Lugares";
+"add_place" = "Añadir Lugar";
+"remove_place" = "Eliminar Lugar";
+"place_details" = "Detalles del Lugar";
+"visit_time" = "Hora de Visita";
+"duration" = "Duración";
+"notes" = "Notas";
+"generate_itinerary" = "Generar Itinerario";
+"regenerate" = "Regenerar";
+"optimize_route" = "Optimizar Ruta";
+"view_on_map" = "Ver en Mapa";
+
+/* Expenses */
+"expenses" = "Gastos";
+"add_expense" = "Añadir Gasto";
+"expense_details" = "Detalles del Gasto";
+"amount" = "Cantidad";
+"description" = "Descripción";
+"category" = "Categoría";
+"paid_by" = "Pagado Por";
+"split_between" = "Dividir Entre";
+"date" = "Fecha";
+"total_expenses" = "Gastos Totales";
+"your_balance" = "Tu Balance";
+"you_owe" = "Debes";
+"owes_you" = "te debe";
+"settle_debt" = "Saldar Deuda";
+"mark_as_settled" = "Marcar como Saldado";
+"expense_added" = "Gasto añadido con éxito";
+"expense_deleted" = "Gasto eliminado con éxito";
+"debts" = "Deudas";
+"no_expenses" = "Aún no hay gastos";
+"settle_with_apple_pay" = "Pagar con Apple Pay";
+"payment_processing" = "Procesando pago...";
+"payment_successful" = "Pago exitoso";
+"payment_failed" = "Pago fallido";
+
+/* Expense Categories */
+"category_food" = "Comida";
+"category_transportation" = "Transporte";
+"category_accommodation" = "Alojamiento";
+"category_activities" = "Actividades";
+"category_shopping" = "Compras";
+"category_other" = "Otro";
+
+/* Bookings */
+"bookings" = "Reservas";
+"book_hotel" = "Reservar Hotel";
+"book_flight" = "Reservar Vuelo";
+"hotel_bookings" = "Reservas de Hotel";
+"flight_bookings" = "Reservas de Vuelo";
+"check_in" = "Entrada";
+"check_out" = "Salida";
+"guests" = "Huéspedes";
+"rooms" = "Habitaciones";
+"departure" = "Salida";
+"arrival" = "Llegada";
+"departure_time" = "Hora de Salida";
+"arrival_time" = "Hora de Llegada";
+"flight_number" = "Número de Vuelo";
+"airline" = "Aerolínea";
+"booking_reference" = "Referencia de Reserva";
+"price_per_night" = "Precio por noche";
+"total_price" = "Precio Total";
+"search_hotels" = "Buscar Hoteles";
+"search_flights" = "Buscar Vuelos";
+"view_booking" = "Ver Reserva";
+"booking_confirmed" = "Reserva confirmada";
+"no_bookings" = "Aún no hay reservas";
+
+/* Photos */
+"photos" = "Fotos";
+"photo_album" = "Álbum de Fotos";
+"add_photos" = "Añadir Fotos";
+"upload_photo" = "Subir Foto";
+"delete_photo" = "Eliminar Foto";
+"view_photo" = "Ver Foto";
+"shared_albums" = "Álbumes Compartidos";
+"no_photos" = "Aún no hay fotos";
+"photo_uploaded" = "Foto subida con éxito";
+"photo_deleted" = "Foto eliminada con éxito";
+"select_photos" = "Seleccionar Fotos";
+"upload_from_library" = "Subir desde Biblioteca";
+"take_photo" = "Tomar Foto";
+
+/* Currency */
+"currency_usd" = "USD";
+"currency_eur" = "EUR";
+"currency_gbp" = "GBP";
+"currency_jpy" = "JPY";
+"currency_cny" = "CNY";
+
+/* Errors */
+"error_generic" = "Algo salió mal";
+"error_network" = "Error de red. Por favor verifica tu conexión.";
+"error_invalid_email" = "Correo electrónico inválido";
+"error_invalid_password" = "La contraseña debe tener al menos 6 caracteres";
+"error_passwords_dont_match" = "Las contraseñas no coinciden";
+"error_email_in_use" = "El correo ya está en uso";
+"error_user_not_found" = "Usuario no encontrado";
+"error_wrong_password" = "Contraseña incorrecta";
+"error_too_many_requests" = "Demasiadas solicitudes. Inténtalo más tarde.";
+"error_loading_trip" = "Error al cargar el viaje";
+"error_loading_expenses" = "Error al cargar los gastos";
+"error_adding_expense" = "Error al añadir gasto";
+"error_uploading_photo" = "Error al subir foto";
+
+/* Premium */
+"premium_title" = "Hazte Premium";
+"premium_feature" = "Función Premium";
+"premium_required" = "Esta función requiere membresía premium";
+"upgrade_now" = "Actualizar Ahora";
+"premium_benefits" = "Beneficios Premium";
+"unlimited_trips" = "Viajes ilimitados";
+"advanced_ai" = "Funciones avanzadas de IA";
+"priority_support" = "Soporte prioritario";
+"ad_free" = "Experiencia sin anuncios";
+
+/* Notifications */
+"notification_trip_invitation" = "%@ te invitó a un viaje";
+"notification_expense_added" = "Nuevo gasto añadido a %@";
+"notification_itinerary_updated" = "Itinerario actualizado para %@";
