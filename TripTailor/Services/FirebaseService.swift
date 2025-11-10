@@ -131,6 +131,136 @@ class FirebaseService {
             "participants": FieldValue.arrayRemove([userId])
         ])
     }
+
+    // MARK: - Payment Operations
+
+    func savePayment(_ payment: Payment) async throws -> String {
+        if let paymentId = payment.id {
+            try db.collection("payments").document(paymentId).setData(from: payment, merge: true)
+            return paymentId
+        } else {
+            let docRef = try db.collection("payments").addDocument(from: payment)
+            return docRef.documentID
+        }
+    }
+
+    func getTripPayments(tripId: String) async throws -> [Payment] {
+        let snapshot = try await db.collection("payments")
+            .whereField("tripId", isEqualTo: tripId)
+            .order(by: "date", descending: true)
+            .getDocuments()
+
+        return snapshot.documents.compactMap { try? $0.data(as: Payment.self) }
+    }
+
+    func getUserPayments(userId: String) async throws -> [Payment] {
+        let sentPayments = try await db.collection("payments")
+            .whereField("fromUserId", isEqualTo: userId)
+            .getDocuments()
+
+        let receivedPayments = try await db.collection("payments")
+            .whereField("toUserId", isEqualTo: userId)
+            .getDocuments()
+
+        let allPayments = sentPayments.documents + receivedPayments.documents
+        return allPayments.compactMap { try? $0.data(as: Payment.self) }
+    }
+
+    func updatePaymentStatus(paymentId: String, status: Payment.PaymentStatus) async throws {
+        try await db.collection("payments").document(paymentId).updateData([
+            "status": status.rawValue
+        ])
+    }
+
+    // MARK: - Photo Operations
+
+    func uploadPhoto(tripId: String, imageData: Data, fileName: String) async throws -> String {
+        let storage = Storage.storage()
+        let storageRef = storage.reference()
+        let photoRef = storageRef.child("trips/\(tripId)/photos/\(fileName)")
+
+        _ = try await photoRef.putDataAsync(imageData)
+        let downloadURL = try await photoRef.downloadURL()
+
+        return downloadURL.absoluteString
+    }
+
+    func deletePhoto(photoURL: String) async throws {
+        let storage = Storage.storage()
+        let photoRef = storage.reference(forURL: photoURL)
+        try await photoRef.delete()
+    }
+
+    func savePhotoMetadata(_ photo: Photo) async throws -> String {
+        if let photoId = photo.id {
+            try db.collection("photos").document(photoId).setData(from: photo, merge: true)
+            return photoId
+        } else {
+            let docRef = try db.collection("photos").addDocument(from: photo)
+            return docRef.documentID
+        }
+    }
+
+    func getTripPhotos(tripId: String) async throws -> [Photo] {
+        let snapshot = try await db.collection("photos")
+            .whereField("tripId", isEqualTo: tripId)
+            .order(by: "createdAt", descending: true)
+            .getDocuments()
+
+        return snapshot.documents.compactMap { try? $0.data(as: Photo.self) }
+    }
+
+    func deletePhotoMetadata(photoId: String) async throws {
+        try await db.collection("photos").document(photoId).delete()
+    }
+
+    // MARK: - Booking Operations
+
+    func saveHotelBooking(_ booking: HotelBooking) async throws -> String {
+        if let bookingId = booking.id {
+            try db.collection("hotelBookings").document(bookingId).setData(from: booking, merge: true)
+            return bookingId
+        } else {
+            let docRef = try db.collection("hotelBookings").addDocument(from: booking)
+            return docRef.documentID
+        }
+    }
+
+    func saveFlightBooking(_ booking: FlightBooking) async throws -> String {
+        if let bookingId = booking.id {
+            try db.collection("flightBookings").document(bookingId).setData(from: booking, merge: true)
+            return bookingId
+        } else {
+            let docRef = try db.collection("flightBookings").addDocument(from: booking)
+            return docRef.documentID
+        }
+    }
+
+    func getTripHotelBookings(tripId: String) async throws -> [HotelBooking] {
+        let snapshot = try await db.collection("hotelBookings")
+            .whereField("tripId", isEqualTo: tripId)
+            .order(by: "checkInDate", descending: false)
+            .getDocuments()
+
+        return snapshot.documents.compactMap { try? $0.data(as: HotelBooking.self) }
+    }
+
+    func getTripFlightBookings(tripId: String) async throws -> [FlightBooking] {
+        let snapshot = try await db.collection("flightBookings")
+            .whereField("tripId", isEqualTo: tripId)
+            .order(by: "departureTime", descending: false)
+            .getDocuments()
+
+        return snapshot.documents.compactMap { try? $0.data(as: FlightBooking.self) }
+    }
+
+    func deleteHotelBooking(bookingId: String) async throws {
+        try await db.collection("hotelBookings").document(bookingId).delete()
+    }
+
+    func deleteFlightBooking(bookingId: String) async throws {
+        try await db.collection("flightBookings").document(bookingId).delete()
+    }
 }
 
 enum FirebaseError: LocalizedError {

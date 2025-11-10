@@ -9,6 +9,7 @@ struct User: Codable, Identifiable {
     var interests: [String]
     var createdAt: Date
     var isPremium: Bool
+    var preferredLanguage: String?
 
     enum CodingKeys: String, CodingKey {
         case id
@@ -18,5 +19,6 @@ struct User: Codable, Identifiable {
         case interests
         case createdAt
         case isPremium
+        case preferredLanguage
     }
 }

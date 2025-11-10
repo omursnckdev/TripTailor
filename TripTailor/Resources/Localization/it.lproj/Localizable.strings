@@ -1,0 +1,48 @@
+/* General */
+"app_name" = "TripTailor";
+"ok" = "OK";
+"cancel" = "Annulla";
+"save" = "Salva";
+"delete" = "Elimina";
+"edit" = "Modifica";
+"done" = "Fatto";
+"close" = "Chiudi";
+"error" = "Errore";
+"success" = "Successo";
+"loading" = "Caricamento...";
+"search" = "Cerca";
+"add" = "Aggiungi";
+"share" = "Condividi";
+"settings" = "Impostazioni";
+
+/* Authentication */
+"sign_in" = "Accedi";
+"sign_up" = "Registrati";
+"sign_out" = "Esci";
+"email" = "Email";
+"password" = "Password";
+"confirm_password" = "Conferma Password";
+"forgot_password" = "Password dimenticata?";
+"display_name" = "Nome visualizzato";
+
+/* Profile */
+"language" = "Lingua";
+"select_language" = "Seleziona Lingua";
+
+/* Expenses */
+"expenses" = "Spese";
+"settle_with_apple_pay" = "Paga con Apple Pay";
+"payment_successful" = "Pagamento riuscito";
+"payment_failed" = "Pagamento fallito";
+
+/* Bookings */
+"bookings" = "Prenotazioni";
+"hotel_bookings" = "Prenotazioni Hotel";
+"flight_bookings" = "Prenotazioni Voli";
+"no_bookings" = "Nessuna prenotazione";
+
+/* Photos */
+"photos" = "Foto";
+"photo_album" = "Album Fotografico";
+"no_photos" = "Nessuna foto";
+"add_photos" = "Aggiungi Foto";

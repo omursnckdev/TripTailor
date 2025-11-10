@@ -1,0 +1,48 @@
+/* General */
+"app_name" = "TripTailor";
+"ok" = "确定";
+"cancel" = "取消";
+"save" = "保存";
+"delete" = "删除";
+"edit" = "编辑";
+"done" = "完成";
+"close" = "关闭";
+"error" = "错误";
+"success" = "成功";
+"loading" = "加载中...";
+"search" = "搜索";
+"add" = "添加";
+"share" = "分享";
+"settings" = "设置";
+
+/* Authentication */
+"sign_in" = "登录";
+"sign_up" = "注册";
+"sign_out" = "退出";
+"email" = "邮箱";
+"password" = "密码";
+"confirm_password" = "确认密码";
+"forgot_password" = "忘记密码？";
+"display_name" = "显示名称";
+
+/* Profile */
+"language" = "语言";
+"select_language" = "选择语言";
+
+/* Expenses */
+"expenses" = "支出";
+"settle_with_apple_pay" = "使用Apple Pay结算";
+"payment_successful" = "支付成功";
+"payment_failed" = "支付失败";
+
+/* Bookings */
+"bookings" = "预订";
+"hotel_bookings" = "酒店预订";
+"flight_bookings" = "航班预订";
+"no_bookings" = "暂无预订";
+
+/* Photos */
+"photos" = "照片";
+"photo_album" = "相册";
+"no_photos" = "暂无照片";
+"add_photos" = "添加照片";
